@@ -1,7 +1,7 @@
 {
  "layers": {
   "boundary": {
-   "retrieved_at": "20261012T154019Z",
+   "retrieved_at": "20261130T120753Z",
    "licence": "APCRDA; redistribution permission not established",
    "interpretation": "Planning geometry, not as-built evidence",
    "sources": [
@@ -18,7 +18,7 @@
    ]
   },
   "zones": {
-   "retrieved_at": "20261012T154019Z",
+   "retrieved_at": "20261130T120753Z",
    "licence": "APCRDA; redistribution permission not established",
    "interpretation": "Planning geometry, not as-built evidence",
    "sources": [
@@ -35,7 +35,7 @@
    ]
   },
   "bunds": {
-   "retrieved_at": "20261012T154019Z",
+   "retrieved_at": "20261130T120753Z",
    "licence": "APCRDA; redistribution permission not established",
    "interpretation": "Planning geometry, not as-built evidence",
    "sources": [
@@ -52,7 +52,7 @@
    ]
   },
   "startup": {
-   "retrieved_at": "20261012T154019Z",
+   "retrieved_at": "20261130T120753Z",
    "licence": "APCRDA; redistribution permission not established",
    "interpretation": "Planning geometry, not as-built evidence",
    "sources": [
@@ -69,7 +69,7 @@
    ]
   },
   "roads": {
-   "retrieved_at": "20261012T154019Z",
+   "retrieved_at": "20261130T120753Z",
    "licence": "APCRDA; redistribution permission not established",
    "interpretation": "Planning geometry, not as-built evidence",
    "sources": [
@@ -426,7 +426,7 @@
    ]
   },
   "roadsurfaces": {
-   "retrieved_at": "20261012T154019Z",
+   "retrieved_at": "20261130T120753Z",
    "licence": "APCRDA; redistribution permission not established",
    "interpretation": "Planning geometry, not as-built evidence",
    "sources": [
@@ -783,7 +783,7 @@
    ]
   },
   "water": {
-   "retrieved_at": "20261012T154019Z",
+   "retrieved_at": "20261130T120753Z",
    "licence": "APCRDA; redistribution permission not established",
    "interpretation": "Planning geometry, not as-built evidence",
    "sources": [
@@ -800,7 +800,7 @@
    ]
   },
   "government": {
-   "retrieved_at": "20261012T154019Z",
+   "retrieved_at": "20261130T120753Z",
    "licence": "APCRDA; redistribution permission not established",
    "interpretation": "Planning geometry, not as-built evidence",
    "sources": [
@@ -817,7 +817,7 @@
    ]
   },
   "parcels": {
-   "retrieved_at": "20261012T154019Z",
+   "retrieved_at": "20261130T120753Z",
    "licence": "APCRDA; redistribution permission not established",
    "interpretation": "Planning geometry, not as-built evidence",
    "sources": [
@@ -834,7 +834,7 @@
    ]
   },
   "allotments": {
-   "retrieved_at": "20261012T154147Z",
+   "retrieved_at": "20261130T120753Z",
    "licence": "APCRDA; redistribution permission not established",
    "interpretation": "Planning geometry, not as-built evidence",
    "sources": [
@@ -851,7 +851,7 @@
    ]
   },
   "allotments2019": {
-   "retrieved_at": "20261012T154147Z",
+   "retrieved_at": "20261130T120753Z",
    "licence": "APCRDA; redistribution permission not established",
    "interpretation": "Planning geometry, not as-built evidence",
    "sources": [
@@ -868,7 +868,7 @@
    ]
   },
   "landprogrammes": {
-   "retrieved_at": "20261012T154019Z",
+   "retrieved_at": "20261130T120753Z",
    "licence": "APCRDA; redistribution permission not established",
    "interpretation": "Planning geometry, not as-built evidence",
    "sources": [
@@ -915,5 +915,5 @@
    ]
   }
  },
- "updated_at": "20261012T154147Z"
+ "updated_at": "20261130T120753Z"
 }
